@@ -1,0 +1,7 @@
+.env
+build/
+.vscode/
+.idea/
+*.o
+*.out
+game_catalog
